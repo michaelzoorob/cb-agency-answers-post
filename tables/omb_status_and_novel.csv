@@ -1,0 +1,61 @@
+fy,board,agency,type,tracking_code,answer,status,contradicts
+2027,BKCB16,Brooklyn Public Library,Capital,216202701C,cannot,funded,0
+2027,BKCB8,Brooklyn Public Library,Expense,208202703E,cannot,funded,0
+2027,BKCB2,Department of Homeless Services,Expense,202202702E,cannot,funded,0
+2027,BKCB4,Department of Homeless Services,Expense,204202701E,cannot,funded,0
+2027,BKCB8,Department of Homeless Services,Expense,208202705E,cannot,funded,0
+2027,MCB1,Department of Homeless Services,Expense,301202701E,cannot,funded,0
+2027,MCB5,Department of Homeless Services,Expense,305202705E,cannot,funded,0
+2027,MCB8,Department of Homeless Services,Expense,308202702E,cannot,funded,0
+2027,QCB1,Department of Homeless Services,Expense,401202701E,alternative,funded,0
+2027,BKCB10,Department of Parks & Recreation,Capital,210202723C,cannot,funded,0
+2027,BKCB18,Department of Parks & Recreation,Capital,218202721C,cannot,funded,0
+2027,BKCB18,Department of Parks & Recreation,Capital,218202722C,cannot,funded,0
+2027,BKCB18,Department of Parks & Recreation,Capital,218202726C,cannot,funded,0
+2027,BKCB18,Department of Parks & Recreation,Capital,218202727C,cannot,funded,0
+2027,BKCB2,Department of Parks & Recreation,Capital,202202709C,cannot,funded,0
+2027,BKCB2,Department of Parks & Recreation,Capital,202202710C,cannot,funded,0
+2027,BKCB6,Department of Parks & Recreation,Capital,206202702CS,cannot,funded,0
+2027,BKCB7,Department of Parks & Recreation,Capital,207202710C,cannot,funded,0
+2027,BKCB8,Department of Parks & Recreation,Capital,208202711C,cannot,funded,0
+2027,MCB12,Department of Parks & Recreation,Capital,312202714C,cannot,funded,0
+2027,MCB12,Department of Parks & Recreation,Capital,312202717C,cannot,funded,0
+2027,MCB4,Department of Parks & Recreation,Capital,304202706C,cannot,funded,0
+2027,MCB4,Department of Parks & Recreation,Capital,304202707C,cannot,funded,0
+2027,MCB7,Department of Parks & Recreation,Capital,307202703C,cannot,funded,0
+2027,MCB9,Department of Parks & Recreation,Capital,309202719C,cannot,funded,0
+2027,QCB5,Department of Parks & Recreation,Capital,405202709C,cannot,funded,0
+2027,SICB2,Department of Parks & Recreation,Capital,502202701C,cannot,funded,0
+2027,BKCB17,Department of Sanitation,Capital,217202713C,cannot,funded,1
+2027,BKCB17,Department of Sanitation,Capital,217202715C,cannot,funded,1
+2027,BXCB2,Department of Sanitation,Capital,102202703C,cannot,funded,1
+2027,BXCB4,Department of Sanitation,Capital,104202719C,cannot,funded,0
+2027,BXCB6,Department of Sanitation,Capital,106202708C,cannot,funded,1
+2027,MCB12,Department of Sanitation,Capital,312202730C,cannot,funded,1
+2027,BKCB14,Housing Preservation & Development,Expense,214202731E,cannot,funded,0
+2027,BXCB4,New York Public Library,Capital,104202726C,cannot,funded,0
+2027,BXCB9,New York Public Library,Expense,109202747E,cannot,funded,0
+2027,MCB2,New York Public Library,Capital,302202719C,cannot,funded,0
+2027,BKCB18,Police Department,Capital,218202746C,cannot,funded,0
+2027,BKCB18,Police Department,Expense,218202706E,cannot,funded,1
+2027,BXCB4,Police Department,Expense,104202741E,cannot,funded,1
+2027,BXCB7,Police Department,Expense,107202736E,cannot,funded,1
+2027,QCB10,Police Department,Expense,410202740E,cannot,funded,1
+2027,QCB11,Police Department,Expense,411202721E,cannot,funded,1
+2027,QCB3,Police Department,Expense,403202749E,cannot,funded,1
+2027,QCB5,Police Department,Expense,405202724E,cannot,funded,1
+2027,QCB6,Police Department,Expense,406202722E,cannot,funded,1
+2027,QCB7,Police Department,Expense,407202723E,cannot,funded,1
+2027,QCB8,Police Department,Expense,408202726E,cannot,funded,1
+2027,QCB9,Police Department,Capital,409202717C,cannot,funded,1
+2027,QCB9,Police Department,Expense,409202723E,cannot,funded,1
+2027,QCB3,Queens Public Library,Expense,403202753E,cannot,funded,0
+2027,BKCB1,Housing Preservation & Development,Capital,201202732C,completed,not funded,0
+2027,BKCB14,Housing Preservation & Development,Capital,214202712C,can,not funded,0
+2027,MCB4,Housing Preservation & Development,Capital,304202718C,can,not funded,0
+2027,QCB4,Housing Preservation & Development,Capital,404202735C,can,not funded,0
+2027,MCB9,Mayor's Office of Criminal Justice,Capital,309202751C,can,not funded,0
+2027,BKCB5,Brooklyn Public Library,Expense,205202701E,cannot,novel,0
+2027,MCB3,Department of Parks & Recreation,Expense,303202715E,cannot,novel,0
+2027,BXCB4,Housing Preservation & Development,Expense,104202735E,can,novel,0
+2027,MCB5,Human Resources Administration,Expense,305202760E,cannot,novel,0

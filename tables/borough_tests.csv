@@ -1,0 +1,57 @@
+fy,agency,short,outcome,requests,p_board,p_shuffle,p_cmh,high,high_pct,low,low_pct,gap_points,adjusted_high,adjusted_low,adjusted_gap_points,p_board_holm,q_board_bh,p_holm,q_bh,p_cmh_holm,q_cmh_bh
+2027,Department of Parks & Recreation,Parks,can,835,0.0218,0.0019,0.00138,Manhattan,29.4,Queens,13.4,16.0,Manhattan,Queens,14.0,0.3917,0.0834,0.0342,0.0073,0.0263,0.0064
+2027,Department of Parks & Recreation,Parks,tailored,835,0.0004,0.0001,1.92e-10,Manhattan,65.0,Queens,32.4,32.6,Manhattan,Queens,30.1,0.0083,0.0083,0.0023,0.0008,0.0,0.0
+2027,Department of Transportation,Transportation,can,617,0.0016,0.0001,1.25e-17,Queens,53.8,Brooklyn,11.8,42.0,Queens,Brooklyn,37.8,0.0361,0.0189,0.0023,0.0008,0.0,0.0
+2027,Department of Transportation,Transportation,tailored,617,0.0089,0.0001,2.35e-10,Bronx,73.9,Queens,37.4,36.5,Bronx,Queens,34.3,0.1865,0.0681,0.0023,0.0008,0.0,0.0
+2027,Police Department,Police,can,234,0.582,0.5516,0.561,Queens,12.1,Bronx,7.5,4.6,Queens,Manhattan,7.6,1.0,0.7767,1.0,0.6678,1.0,0.6787
+2027,Police Department,Police,tailored,234,0.0177,0.0166,0.0264,Manhattan,16.0,Queens,3.4,12.6,Manhattan,Queens,16.0,0.3363,0.0814,0.249,0.0424,0.3954,0.0674
+2027,Department of Sanitation,Sanitation,can,206,0.2852,0.1861,0.171,Queens,20.0,Bronx,5.9,14.1,Queens,Bronx,13.5,1.0,0.5334,1.0,0.3057,1.0,0.2802
+2027,Department of Sanitation,Sanitation,tailored,206,0.7084,0.537,0.52,Queens,28.0,Bronx,20.6,7.4,Manhattan,Brooklyn,8.0,1.0,0.8147,1.0,0.6678,1.0,0.6646
+2027,Department of Environmental Protection,Environmental Protection,can,191,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2027,Department of Environmental Protection,Environmental Protection,tailored,191,0.0369,0.0002,1.25e-06,Bronx,0.0,Bronx,0.0,0.0,Bronx,Manhattan,0.9,0.5897,0.106,0.004,0.0011,0.0,0.0
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),can,145,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),tailored,145,0.3676,0.0859,0.113,Bronx,61.5,Brooklyn,40.0,21.5,Bronx,Brooklyn,21.4,1.0,0.604,1.0,0.1928,1.0,0.242
+2027,School Construction Authority,School Construction Authority,can,140,0.0537,0.0922,0.116,Bronx,17.4,Manhattan,5.3,12.1,Bronx,Queens,10.7,0.8061,0.1334,1.0,0.1928,1.0,0.242
+2027,School Construction Authority,School Construction Authority,tailored,140,0.8054,0.7664,0.762,Bronx,13.0,Brooklyn,6.9,6.1,Bronx,Brooklyn,8.4,1.0,0.8822,1.0,0.8394,1.0,0.8349
+2027,Department for the Aging,Aging,can,140,0.6416,0.6862,0.657,Queens,21.2,Brooklyn,10.3,10.9,Queens,Manhattan,9.2,1.0,0.7767,1.0,0.7892,1.0,0.7556
+2027,Department for the Aging,Aging,tailored,140,0.4336,0.2753,0.238,Bronx,23.1,Queens,6.1,17.0,Bronx,Queens,14.2,1.0,0.6233,1.0,0.4221,1.0,0.3656
+2027,Department of Education,Education (DOE),can,140,0.4006,0.4111,0.395,Bronx,3.8,Manhattan,0.0,3.8,Bronx,Queens,4.2,1.0,0.6143,1.0,0.5909,1.0,0.5615
+2027,Department of Education,Education (DOE),tailored,140,0.6158,0.4692,0.415,Brooklyn,11.5,Manhattan,1.9,9.6,Brooklyn,Queens,7.1,1.0,0.7767,1.0,0.6347,1.0,0.5615
+2027,Housing Preservation & Development,Housing (HPD),can,139,0.058,0.0023,0.00491,Queens,96.2,Brooklyn,41.3,54.9,Queens,Brooklyn,29.8,0.8123,0.1334,0.0391,0.0076,0.0835,0.0152
+2027,Housing Preservation & Development,Housing (HPD),tailored,139,0.2774,0.16,0.14,Manhattan,43.8,Queens,19.2,24.6,Manhattan,Queens,19.7,1.0,0.5334,1.0,0.3057,1.0,0.2674
+2027,MTA / NYC Transit,MTA / NYC Transit,can,111,,,,Brooklyn,0.0,Brooklyn,0.0,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2027,MTA / NYC Transit,MTA / NYC Transit,tailored,111,,,,Brooklyn,0.0,Brooklyn,0.0,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2027,Youth & Community Development,Youth (DYCD),can,109,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2027,Youth & Community Development,Youth (DYCD),tailored,109,0.9002,0.891,0.876,Bronx,53.6,Brooklyn,44.0,9.6,Manhattan,Bronx,4.1,1.0,0.9332,1.0,0.891,1.0,0.9115
+2027,Economic Development Corporation,Economic Development Corp.,can,77,0.3015,0.1793,0.155,Manhattan,19.0,Brooklyn,12.1,6.9,Manhattan,Brooklyn,1.0,1.0,0.5334,1.0,0.3057,1.0,0.2748
+2027,Economic Development Corporation,Economic Development Corp.,tailored,77,0.0159,0.0017,0.00528,Manhattan,76.2,Brooklyn,48.5,27.7,Manhattan,Brooklyn,18.6,0.3172,0.0814,0.0323,0.0073,0.0844,0.0152
+2027,Fire Department,Fire,can,77,0.9332,0.8547,0.911,Brooklyn,35.0,Queens,20.5,14.5,Brooklyn,Queens,4.2,1.0,0.9332,1.0,0.891,1.0,0.9115
+2027,Fire Department,Fire,tailored,77,0.0299,0.0047,0.0019,Brooklyn,30.0,Queens,0.0,30.0,Brooklyn,Queens,27.8,0.509,0.0984,0.0752,0.0135,0.0342,0.0073
+2026,Department of Parks & Recreation,Parks,can,848,0.0,0.0001,3.36e-09,Manhattan,26.5,Queens,4.0,22.5,Manhattan,Queens,20.7,,,,,,
+2026,Department of Parks & Recreation,Parks,tailored,848,0.0,0.0001,5.59e-13,Manhattan,65.0,Brooklyn,29.1,35.9,Manhattan,Brooklyn,32.2,,,,,,
+2026,Department of Transportation,Transportation,can,628,0.0,0.0001,2.76e-25,Queens,60.5,Bronx,3.1,57.4,Queens,Staten Island,59.1,,,,,,
+2026,Department of Transportation,Transportation,tailored,628,0.19,0.0003,0.000697,Manhattan,51.9,Staten Island,16.7,35.2,Manhattan,Staten Island,32.5,,,,,,
+2026,Police Department,Police,can,217,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Police Department,Police,tailored,217,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Department of Sanitation,Sanitation,can,217,0.4962,0.5183,0.461,Bronx,11.4,Queens,7.5,3.9,Bronx,Queens,6.0,,,,,,
+2026,Department of Sanitation,Sanitation,tailored,217,0.0858,0.0488,0.0538,Manhattan,28.2,Brooklyn,10.2,18.0,Manhattan,Bronx,14.6,,,,,,
+2026,Department of Environmental Protection,Environmental Protection,can,194,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Department of Environmental Protection,Environmental Protection,tailored,194,0.0383,0.0039,0.000987,Bronx,0.0,Bronx,0.0,0.0,Manhattan,Queens,1.0,,,,,,
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),can,136,0.5381,0.4719,0.433,Brooklyn,9.4,Manhattan,2.9,6.5,Brooklyn,Manhattan,6.4,,,,,,
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),tailored,136,0.9659,0.9579,0.915,Bronx,35.5,Manhattan,32.4,3.1,Brooklyn,Bronx,5.4,,,,,,
+2026,School Construction Authority,School Construction Authority,can,132,,,,Brooklyn,0.0,Brooklyn,0.0,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2026,School Construction Authority,School Construction Authority,tailored,132,,,,Brooklyn,0.0,Brooklyn,0.0,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2026,Department for the Aging,Aging,can,132,0.2039,0.0991,0.127,Manhattan,20.5,Brooklyn,5.1,15.4,Manhattan,Brooklyn,11.3,,,,,,
+2026,Department for the Aging,Aging,tailored,132,0.1446,0.0775,0.0945,Manhattan,43.6,Brooklyn,23.1,20.5,Manhattan,Brooklyn,21.8,,,,,,
+2026,Department of Education,Education (DOE),can,150,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Department of Education,Education (DOE),tailored,150,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Housing Preservation & Development,Housing (HPD),can,159,0.1544,0.0136,0.0199,Bronx,81.8,Manhattan,43.1,38.7,Bronx,Brooklyn,35.2,,,,,,
+2026,Housing Preservation & Development,Housing (HPD),tailored,159,0.0562,0.0053,0.00504,Brooklyn,78.0,Queens,37.5,40.5,Brooklyn,Queens,37.3,,,,,,
+2026,MTA / NYC Transit,MTA / NYC Transit,can,120,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,MTA / NYC Transit,MTA / NYC Transit,tailored,120,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Youth & Community Development,Youth (DYCD),can,100,,,,Bronx,0.0,Bronx,0.0,0.0,Bronx,Bronx,0.0,,,,,,
+2026,Youth & Community Development,Youth (DYCD),tailored,100,0.626,0.6544,0.599,Manhattan,31.2,Bronx,12.0,19.2,Manhattan,Bronx,8.1,,,,,,
+2026,Economic Development Corporation,Economic Development Corp.,can,77,0.1256,0.1274,0.129,Brooklyn,6.9,Brooklyn,6.9,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2026,Economic Development Corporation,Economic Development Corp.,tailored,77,0.3581,0.2131,0.176,Brooklyn,65.5,Brooklyn,65.5,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2026,Fire Department,Fire,can,82,,,,Brooklyn,0.0,Brooklyn,0.0,0.0,Brooklyn,Brooklyn,0.0,,,,,,
+2026,Fire Department,Fire,tailored,82,,,,Brooklyn,0.0,Brooklyn,0.0,0.0,Brooklyn,Brooklyn,0.0,,,,,,

@@ -1,0 +1,60 @@
+board,puma_geoid,puma_name,shared_puma,median_household_income,moe,source,pulled
+BKCB1,3604301,NYC-Brooklyn Community District 1--Williamsburg & Greenpoint PUMA,0,104479,3806,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB10,3604310,NYC-Brooklyn Community District 10--Bay Ridge & Dyker Heights PUMA,0,89272,3346,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB11,3604311,NYC-Brooklyn Community District 11--Bensonhurst & Bath Beach PUMA,0,68567,3520,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB12,3604312,NYC-Brooklyn Community District 12--Borough Park & Kensington PUMA,0,66966,3090,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB13,3604313,NYC-Brooklyn Community District 13--Coney Island & Brighton Beach PUMA,0,45806,2593,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB14,3604314,NYC-Brooklyn Community District 14--Flatbush & Midwood PUMA,0,80606,2939,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB15,3604315,NYC-Brooklyn Community District 15--Sheepshead Bay & Gravesend (East) PUMA,0,71850,3224,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB16,3604316,NYC-Brooklyn Community District 16--Ocean Hill & Brownsville PUMA,0,44098,3432,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB17,3604317,NYC-Brooklyn Community District 17--East Flatbush PUMA,0,70105,5081,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB18,3604318,NYC-Brooklyn Community District 18--Canarsie & Flatlands PUMA,0,89779,2857,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB2,3604302,NYC-Brooklyn Community District 2--Downtown Brooklyn & Fort Greene PUMA,0,146067,8061,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB3,3604303,NYC-Brooklyn Community District 3--Bedford-Stuyvesant PUMA,0,81363,3962,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB4,3604304,NYC-Brooklyn Community District 4--Bushwick PUMA,0,85568,5147,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB5,3604305,NYC-Brooklyn Community District 5--East New York & Cypress Hills PUMA,0,55739,3147,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB6,3604306,NYC-Brooklyn Community District 6--Park Slope & Carroll Gardens PUMA,0,170965,8593,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB7,3604307,NYC-Brooklyn Community District 7--Sunset Park & Windsor Terrace PUMA,0,89890,3056,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB8,3604308,NYC-Brooklyn Community District 8--Crown Heights (North) PUMA,0,91800,5422,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BKCB9,3604309,NYC-Brooklyn Community District 9--Crown Heights (South) PUMA,0,77928,5080,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB1,3604221,"NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven, Longwood, & Hunts Point PUMA",1,31872,2040,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB10,3604210,NYC-Bronx Community District 10--Co-op City & Throgs Neck PUMA,0,69626,3385,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB11,3604211,NYC-Bronx Community District 11--Pelham Parkway & Morris Park PUMA,0,64010,3311,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB12,3604212,"NYC-Bronx Community District 12--Wakefield, Williamsbridge, & Eastchester PUMA",0,67446,4655,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB2,3604221,"NYC-Bronx Community Districts 1 & 2--Melrose, Mott Haven, Longwood, & Hunts Point PUMA",1,31872,2040,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB3,3604263,"NYC-Bronx Community Districts 3 & 6--Morrisania, Tremont, Belmont, & West Farms PUMA",1,33377,2422,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB4,3604204,NYC-Bronx Community District 4--Highbridge & Concourse PUMA,0,44672,3628,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB5,3604205,NYC-Bronx Community District 5--Morris Heights & Mount Hope PUMA,0,36633,2348,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB6,3604263,"NYC-Bronx Community Districts 3 & 6--Morrisania, Tremont, Belmont, & West Farms PUMA",1,33377,2422,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB7,3604207,"NYC-Bronx Community District 7--Fordham, Bedford Park, & Norwood PUMA",0,44354,2580,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB8,3604208,"NYC-Bronx Community District 8--Riverdale, Kingsbridge, & Marble Hill PUMA",0,80479,4683,"ACS 2020-2024 5-year, table B19013",2026-12-19
+BXCB9,3604209,NYC-Bronx Community District 9--Soundview & Parkchester PUMA,0,48762,2435,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB1,3604121,NYC-Manhattan Community Districts 1 & 2--Financial District & Greenwich Village PUMA,1,183457,5051,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB10,3604110,NYC-Manhattan Community District 10--Harlem PUMA,0,57391,3653,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB11,3604111,NYC-Manhattan Community District 11--East Harlem PUMA,0,42218,4269,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB12,3604112,NYC-Manhattan Community District 12--Washington Heights & Inwood PUMA,0,64925,4054,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB2,3604121,NYC-Manhattan Community Districts 1 & 2--Financial District & Greenwich Village PUMA,1,183457,5051,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB3,3604103,NYC-Manhattan Community District 3--Lower East Side & Chinatown PUMA,0,59411,5467,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB4,3604104,NYC-Manhattan Community District 4--Chelsea & Hell's Kitchen PUMA,0,116564,6303,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB5,3604165,"NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flatiron PUMA",1,154348,7143,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB6,3604165,"NYC-Manhattan Community Districts 5 & 6--Midtown, East Midtown, & Flatiron PUMA",1,154348,7143,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB7,3604107,NYC-Manhattan Community District 7--Upper West Side PUMA,0,147384,5623,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB8,3604108,NYC-Manhattan Community District 8--Upper East Side & Roosevelt Island PUMA,0,154152,7446,"ACS 2020-2024 5-year, table B19013",2026-12-19
+MCB9,3604109,NYC-Manhattan Community District 9--Morningside Heights & Hamilton Heights PUMA,0,63429,4530,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB1,3604401,NYC-Queens Community District 1--Astoria & Queensbridge PUMA,0,89683,3330,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB10,3604410,NYC-Queens Community District 10--South Ozone Park & Howard Beach PUMA,0,97239,4241,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB11,3604411,"NYC-Queens Community District 11--Auburndale, Bayside, & Douglaston PUMA",0,106192,4677,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB12,3604412,"NYC-Queens Community District 12--Jamaica, St. Albans, & Hollis PUMA",0,77558,2253,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB13,3604413,"NYC-Queens Community District 13--Queens Village, Bellerose, & Rosedale PUMA",0,109756,3633,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB14,3604414,NYC-Queens Community District 14--The Rockaways PUMA,0,67413,4531,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB2,3604402,"NYC-Queens Community District 2--Long Island City, Sunnyside, & Woodside PUMA",0,95141,4513,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB3,3604403,NYC-Queens Community District 3--Jackson Heights & East Elmhurst PUMA,0,78474,2754,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB4,3604404,NYC-Queens Community District 4--Elmhurst & Corona PUMA,0,71309,2604,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB5,3604405,"NYC-Queens Community District 5--Ridgewood, Maspeth, & Middle Village PUMA",0,88685,3393,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB6,3604406,NYC-Queens Community District 6--Forest Hills & Rego Park PUMA,0,99373,4145,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB7,3604407,"NYC-Queens Community District 7--Flushing, Murray Hill, & Whitestone PUMA",0,72104,2718,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB8,3604408,"NYC-Queens Community District 8--Fresh Meadows, Hillcrest, & Briarwood PUMA",0,86709,3827,"ACS 2020-2024 5-year, table B19013",2026-12-19
+QCB9,3604409,"NYC-Queens Community District 9--Kew Gardens, Richmond Hill, & Woodhaven PUMA",0,87192,2889,"ACS 2020-2024 5-year, table B19013",2026-12-19
+SICB1,3604501,NYC-Staten Island Community District 1--North Shore PUMA,0,86689,4039,"ACS 2020-2024 5-year, table B19013",2026-12-19
+SICB2,3604502,NYC-Staten Island Community District 2--Mid-Island PUMA,0,92961,4538,"ACS 2020-2024 5-year, table B19013",2026-12-19
+SICB3,3604503,NYC-Staten Island Community District 3--South Shore PUMA,0,114562,4247,"ACS 2020-2024 5-year, table B19013",2026-12-19

@@ -1,0 +1,201 @@
+{
+ "fy2026_alternative_n": 100,
+ "fy2026_alternative_pct": 2.6,
+ "fy2026_can_n": 605,
+ "fy2026_can_pct": 15.8,
+ "fy2026_cannot_n": 1366,
+ "fy2026_cannot_pct": 35.8,
+ "fy2026_completed_n": 187,
+ "fy2026_completed_pct": 4.9,
+ "fy2026_none_n": 12,
+ "fy2026_none_pct": 0.3,
+ "fy2026_oppose_n": 1371,
+ "fy2026_oppose_pct": 35.9,
+ "fy2026_other_n": 3,
+ "fy2026_other_pct": 0.1,
+ "fy2026_requests": 3820,
+ "fy2026_unclear_n": 176,
+ "fy2026_unclear_pct": 4.6,
+ "fy2027_alternative_n": 93,
+ "fy2027_alternative_pct": 2.4,
+ "fy2027_can_n": 706,
+ "fy2027_can_pct": 18.5,
+ "fy2027_cannot_n": 1586,
+ "fy2027_cannot_pct": 41.6,
+ "fy2027_completed_n": 458,
+ "fy2027_completed_pct": 12.0,
+ "fy2027_none_n": 0,
+ "fy2027_none_pct": 0.0,
+ "fy2027_oppose_n": 807,
+ "fy2027_oppose_pct": 21.2,
+ "fy2027_other_n": 0,
+ "fy2027_other_pct": 0.0,
+ "fy2027_requests": 3809,
+ "fy2027_unclear_n": 159,
+ "fy2027_unclear_pct": 4.2,
+ "most_can_1": "Housing (HPD): 88 of 139 (63.3%)",
+ "most_can_2": "Transportation: 204 of 617 (33.1%)",
+ "most_can_3": "NYCHA: 20 of 71 (28.2%)",
+ "top15_agencies": [
+  "Parks",
+  "Transportation",
+  "Police",
+  "Sanitation",
+  "Environmental Protection",
+  "Health (DOHMH)",
+  "School Construction Authority",
+  "Aging",
+  "Education (DOE)",
+  "Housing (HPD)",
+  "MTA / NYC Transit",
+  "Youth (DYCD)",
+  "Economic Development Corp.",
+  "Fire",
+  "NYCHA"
+ ],
+ "top15_can_accommodate": [
+  {
+   "agency": "Housing (HPD)",
+   "can2026": 80,
+   "can2027": 88,
+   "can_pct2026": 50.3,
+   "can_pct2027": 63.3,
+   "n2026": 159,
+   "n2027": 139
+  },
+  {
+   "agency": "Transportation",
+   "can2026": 181,
+   "can2027": 204,
+   "can_pct2026": 28.8,
+   "can_pct2027": 33.1,
+   "n2026": 628,
+   "n2027": 617
+  },
+  {
+   "agency": "NYCHA",
+   "can2026": 24,
+   "can2027": 20,
+   "can_pct2026": 30.4,
+   "can_pct2027": 28.2,
+   "n2026": 79,
+   "n2027": 71
+  },
+  {
+   "agency": "Fire",
+   "can2026": 0,
+   "can2027": 19,
+   "can_pct2026": 0.0,
+   "can_pct2027": 24.7,
+   "n2026": 82,
+   "n2027": 77
+  },
+  {
+   "agency": "Parks",
+   "can2026": 123,
+   "can2027": 176,
+   "can_pct2026": 14.5,
+   "can_pct2027": 21.1,
+   "n2026": 848,
+   "n2027": 835
+  },
+  {
+   "agency": "Economic Development Corp.",
+   "can2026": 8,
+   "can2027": 14,
+   "can_pct2026": 10.4,
+   "can_pct2027": 18.2,
+   "n2026": 77,
+   "n2027": 77
+  },
+  {
+   "agency": "Aging",
+   "can2026": 17,
+   "can2027": 19,
+   "can_pct2026": 12.9,
+   "can_pct2027": 13.6,
+   "n2026": 132,
+   "n2027": 140
+  },
+  {
+   "agency": "Sanitation",
+   "can2026": 21,
+   "can2027": 27,
+   "can_pct2026": 9.7,
+   "can_pct2027": 13.1,
+   "n2026": 217,
+   "n2027": 206
+  },
+  {
+   "agency": "School Construction Authority",
+   "can2026": 0,
+   "can2027": 16,
+   "can_pct2026": 0.0,
+   "can_pct2027": 11.4,
+   "n2026": 132,
+   "n2027": 140
+  },
+  {
+   "agency": "Police",
+   "can2026": 0,
+   "can2027": 20,
+   "can_pct2026": 0.0,
+   "can_pct2027": 8.5,
+   "n2026": 217,
+   "n2027": 234
+  },
+  {
+   "agency": "Education (DOE)",
+   "can2026": 0,
+   "can2027": 2,
+   "can_pct2026": 0.0,
+   "can_pct2027": 1.4,
+   "n2026": 150,
+   "n2027": 140
+  },
+  {
+   "agency": "Environmental Protection",
+   "can2026": 0,
+   "can2027": 0,
+   "can_pct2026": 0.0,
+   "can_pct2027": 0.0,
+   "n2026": 194,
+   "n2027": 191
+  },
+  {
+   "agency": "Health (DOHMH)",
+   "can2026": 7,
+   "can2027": 0,
+   "can_pct2026": 5.1,
+   "can_pct2027": 0.0,
+   "n2026": 136,
+   "n2027": 145
+  },
+  {
+   "agency": "MTA / NYC Transit",
+   "can2026": 0,
+   "can2027": 0,
+   "can_pct2026": 0.0,
+   "can_pct2027": 0.0,
+   "n2026": 120,
+   "n2027": 111
+  },
+  {
+   "agency": "Youth (DYCD)",
+   "can2026": 0,
+   "can2027": 0,
+   "can_pct2026": 0.0,
+   "can_pct2027": 0.0,
+   "n2026": 100,
+   "n2027": 109
+  }
+ ],
+ "top15_share_of_fy2027_requests_pct": 84.9,
+ "top15_zero_can_fy2027": [
+  "Environmental Protection",
+  "Health (DOHMH)",
+  "MTA / NYC Transit",
+  "Youth (DYCD)"
+ ],
+ "top15_zero_can_fy2027_requests": 556
+}

@@ -1,0 +1,54 @@
+{
+ "data_dir_default": "~/Downloads",
+ "built_by": "the app's pipeline (nyc-cb-budget-requests)",
+ "files": [
+  {
+   "file": "CB FY2020 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3041951,
+   "sha256": "9f22d83b23a8dfb969d14cd39a84854a95658fbafb56246bf00bc5cc1b25e088",
+   "rows": 3588
+  },
+  {
+   "file": "CB FY2021 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3206239,
+   "sha256": "e2fada7c46bd4edc5c4526a97063f87e2d352934027f7da40dd5b9cbc51f3fe3",
+   "rows": 3411
+  },
+  {
+   "file": "CB FY2022 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3284646,
+   "sha256": "9776dfdde866af9d384bdd9f4ade5a2f69d446231029bc7759c8beb5a3fc0a3e",
+   "rows": 3598
+  },
+  {
+   "file": "CB FY2023 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3498766,
+   "sha256": "c19cece78ed34f2b52011fd3b801f97910c47954a3a070a4a8198f932fc77e21",
+   "rows": 3814
+  },
+  {
+   "file": "CB FY2024 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3369322,
+   "sha256": "a7b2de40280de0bc846c2fdcf97c1e4c910643f532757a3c46dbd427dc72b82d",
+   "rows": 3727
+  },
+  {
+   "file": "CB FY2025 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3261576,
+   "sha256": "f1090419a1330693c8aa0af26b4f294b0c3e9acf711fcf506f9be1e89b05b59a",
+   "rows": 3661
+  },
+  {
+   "file": "CB FY2026 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 3934673,
+   "sha256": "f6ed7371424bd747911b3d4e7a564fbdb7961b9b98bde2acdae7082e5ede4908",
+   "rows": 3820
+  },
+  {
+   "file": "CB FY2027 Requests (all boards, detailed, 2-stage).csv",
+   "bytes": 4201380,
+   "sha256": "63de4060172eaaae4902321eb9ccf736f4b5fcd0e15038fa9861663af3689f19",
+   "rows": 3809
+  }
+ ]
+}

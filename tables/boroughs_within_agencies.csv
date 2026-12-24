@@ -1,0 +1,141 @@
+fy,agency,short,borough,requests,can,pct_can,expected_pct_can,tailored,pct_tailored,expected_pct_tailored
+2027,Department of Parks & Recreation,Parks,Bronx,141,26,18.4,22.1,74,52.5,46.5
+2027,Department of Parks & Recreation,Parks,Brooklyn,270,66,24.4,22.7,97,35.9,42.8
+2027,Department of Parks & Recreation,Parks,Manhattan,177,52,29.4,20.9,115,65.0,45.8
+2027,Department of Parks & Recreation,Parks,Queens,238,32,13.4,18.9,77,32.4,43.3
+2027,Department of Parks & Recreation,Parks,Staten Island,9,0,0.0,17.2,7,77.8,50.5
+2027,Department of Transportation,Transportation,Bronx,88,27,30.7,31.0,65,73.9,52.9
+2027,Department of Transportation,Transportation,Brooklyn,211,25,11.8,30.6,98,46.4,49.4
+2027,Department of Transportation,Transportation,Manhattan,120,54,45.0,36.1,81,67.5,53.3
+2027,Department of Transportation,Transportation,Queens,182,98,53.8,34.8,68,37.4,50.7
+2027,Department of Transportation,Transportation,Staten Island,16,0,0.0,33.6,3,18.8,49.9
+2027,Police Department,Police,Bronx,53,4,7.5,6.8,6,11.3,7.1
+2027,Police Department,Police,Brooklyn,92,7,7.6,8.7,7,7.6,8.0
+2027,Police Department,Police,Manhattan,25,2,8.0,11.8,4,16.0,6.0
+2027,Police Department,Police,Queens,58,7,12.1,8.3,2,3.4,9.4
+2027,Police Department,Police,Staten Island,6,0,0.0,10.0,0,0.0,15.4
+2027,Department of Sanitation,Sanitation,Bronx,34,2,5.9,12.1,7,20.6,18.0
+2027,Department of Sanitation,Sanitation,Brooklyn,82,9,11.0,14.3,17,20.7,25.4
+2027,Department of Sanitation,Sanitation,Manhattan,38,6,15.8,9.9,9,23.7,20.4
+2027,Department of Sanitation,Sanitation,Queens,50,10,20.0,12.7,14,28.0,25.0
+2027,Department of Sanitation,Sanitation,Staten Island,2,0,0.0,9.1,1,50.0,50.0
+2027,Department of Environmental Protection,Environmental Protection,Bronx,20,0,0.0,0.0,0,0.0,1.4
+2027,Department of Environmental Protection,Environmental Protection,Brooklyn,70,0,0.0,0.0,0,0.0,1.8
+2027,Department of Environmental Protection,Environmental Protection,Manhattan,24,0,0.0,0.0,0,0.0,2.3
+2027,Department of Environmental Protection,Environmental Protection,Queens,65,0,0.0,0.0,0,0.0,2.3
+2027,Department of Environmental Protection,Environmental Protection,Staten Island,12,0,0.0,0.0,4,33.3,3.8
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),Bronx,26,0,0.0,0.0,16,61.5,41.9
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),Brooklyn,60,0,0.0,0.0,24,40.0,41.8
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),Manhattan,42,0,0.0,0.0,17,40.5,42.2
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),Queens,16,0,0.0,0.0,4,25.0,43.4
+2027,Dept. of Health & Mental Hygiene,Health (DOHMH),Staten Island,1,0,0.0,0.0,0,0.0,34.6
+2027,School Construction Authority,School Construction Authority,Bronx,23,4,17.4,11.5,3,13.0,10.0
+2027,School Construction Authority,School Construction Authority,Brooklyn,29,4,13.8,12.2,2,6.9,12.3
+2027,School Construction Authority,School Construction Authority,Manhattan,57,3,5.3,8.6,6,10.5,9.4
+2027,School Construction Authority,School Construction Authority,Queens,29,3,10.3,15.1,3,10.3,9.5
+2027,School Construction Authority,School Construction Authority,Staten Island,2,2,100.0,27.5,0,0.0,0.0
+2027,Department for the Aging,Aging,Bronx,26,3,11.5,9.6,6,23.1,12.9
+2027,Department for the Aging,Aging,Brooklyn,39,4,10.3,12.2,4,10.3,13.4
+2027,Department for the Aging,Aging,Manhattan,39,5,12.8,16.3,5,12.8,12.4
+2027,Department for the Aging,Aging,Queens,33,7,21.2,15.5,2,6.1,10.1
+2027,Department for the Aging,Aging,Staten Island,3,0,0.0,10.3,0,0.0,7.7
+2027,Department of Education,Education (DOE),Bronx,26,1,3.8,1.3,2,7.7,4.5
+2027,Department of Education,Education (DOE),Brooklyn,26,1,3.8,2.1,3,11.5,7.2
+2027,Department of Education,Education (DOE),Manhattan,52,0,0.0,1.2,1,1.9,4.0
+2027,Department of Education,Education (DOE),Queens,31,0,0.0,1.7,3,9.7,12.5
+2027,Department of Education,Education (DOE),Staten Island,5,0,0.0,0.0,0,0.0,0.0
+2027,Housing Preservation & Development,Housing (HPD),Bronx,19,14,73.7,57.6,7,36.8,32.5
+2027,Housing Preservation & Development,Housing (HPD),Brooklyn,46,19,41.3,55.6,15,32.6,38.3
+2027,Housing Preservation & Development,Housing (HPD),Manhattan,48,30,62.5,63.5,21,43.8,34.4
+2027,Housing Preservation & Development,Housing (HPD),Queens,26,25,96.2,80.7,5,19.2,29.5
+2027,Housing Preservation & Development,Housing (HPD),Staten Island,0,0,,,0,,
+2027,MTA / NYC Transit,MTA / NYC Transit,Bronx,19,0,0.0,0.0,0,0.0,0.0
+2027,MTA / NYC Transit,MTA / NYC Transit,Brooklyn,56,0,0.0,0.0,0,0.0,0.0
+2027,MTA / NYC Transit,MTA / NYC Transit,Manhattan,20,0,0.0,0.0,0,0.0,0.0
+2027,MTA / NYC Transit,MTA / NYC Transit,Queens,15,0,0.0,0.0,0,0.0,0.0
+2027,MTA / NYC Transit,MTA / NYC Transit,Staten Island,1,0,0.0,0.0,0,0.0,0.0
+2027,Youth & Community Development,Youth (DYCD),Bronx,28,0,0.0,0.0,15,53.6,55.1
+2027,Youth & Community Development,Youth (DYCD),Brooklyn,25,0,0.0,0.0,11,44.0,43.4
+2027,Youth & Community Development,Youth (DYCD),Manhattan,36,0,0.0,0.0,17,47.2,44.6
+2027,Youth & Community Development,Youth (DYCD),Queens,17,0,0.0,0.0,8,47.1,46.9
+2027,Youth & Community Development,Youth (DYCD),Staten Island,3,0,0.0,0.0,0,0.0,23.6
+2027,Economic Development Corporation,Economic Development Corp.,Bronx,12,2,16.7,17.5,3,25.0,62.4
+2027,Economic Development Corporation,Economic Development Corp.,Brooklyn,33,4,12.1,16.3,16,48.5,52.8
+2027,Economic Development Corporation,Economic Development Corp.,Manhattan,21,4,19.0,22.2,16,76.2,61.9
+2027,Economic Development Corporation,Economic Development Corp.,Queens,10,3,30.0,17.0,7,70.0,44.7
+2027,Economic Development Corporation,Economic Development Corp.,Staten Island,1,1,100.0,16.7,1,100.0,62.5
+2027,Fire Department,Fire,Bronx,9,2,22.2,28.2,3,33.3,20.9
+2027,Fire Department,Fire,Brooklyn,20,7,35.0,31.3,6,30.0,13.4
+2027,Fire Department,Fire,Manhattan,4,1,25.0,24.4,1,25.0,12.9
+2027,Fire Department,Fire,Queens,44,9,20.5,21.0,0,0.0,11.2
+2027,Fire Department,Fire,Staten Island,0,0,,,0,,
+2026,Department of Parks & Recreation,Parks,Bronx,141,20,14.2,16.3,49,34.8,41.7
+2026,Department of Parks & Recreation,Parks,Brooklyn,244,39,16.0,15.0,71,29.1,39.6
+2026,Department of Parks & Recreation,Parks,Manhattan,200,53,26.5,14.8,130,65.0,43.3
+2026,Department of Parks & Recreation,Parks,Queens,253,10,4.0,13.0,92,36.4,41.1
+2026,Department of Parks & Recreation,Parks,Staten Island,10,1,10.0,14.4,8,80.0,51.1
+2026,Department of Transportation,Transportation,Bronx,96,3,3.1,28.0,37,38.5,34.2
+2026,Department of Transportation,Transportation,Brooklyn,217,38,17.5,25.6,63,29.0,34.1
+2026,Department of Transportation,Transportation,Manhattan,106,27,25.5,27.4,55,51.9,37.4
+2026,Department of Transportation,Transportation,Queens,185,112,60.5,32.9,64,34.6,36.9
+2026,Department of Transportation,Transportation,Staten Island,24,1,4.2,35.7,4,16.7,34.7
+2026,Police Department,Police,Bronx,51,0,0.0,0.0,0,0.0,0.0
+2026,Police Department,Police,Brooklyn,64,0,0.0,0.0,0,0.0,0.0
+2026,Police Department,Police,Manhattan,41,0,0.0,0.0,0,0.0,0.0
+2026,Police Department,Police,Queens,54,0,0.0,0.0,0,0.0,0.0
+2026,Police Department,Police,Staten Island,7,0,0.0,0.0,0,0.0,0.0
+2026,Department of Sanitation,Sanitation,Bronx,35,4,11.4,7.6,4,11.4,17.9
+2026,Department of Sanitation,Sanitation,Brooklyn,88,8,9.1,9.5,9,10.2,15.6
+2026,Department of Sanitation,Sanitation,Manhattan,39,4,10.3,11.9,11,28.2,20.1
+2026,Department of Sanitation,Sanitation,Queens,53,4,7.5,9.7,13,24.5,19.4
+2026,Department of Sanitation,Sanitation,Staten Island,2,1,50.0,15.7,1,50.0,10.1
+2026,Department of Environmental Protection,Environmental Protection,Bronx,20,0,0.0,0.0,0,0.0,1.6
+2026,Department of Environmental Protection,Environmental Protection,Brooklyn,69,0,0.0,0.0,0,0.0,1.4
+2026,Department of Environmental Protection,Environmental Protection,Manhattan,23,0,0.0,0.0,0,0.0,0.7
+2026,Department of Environmental Protection,Environmental Protection,Queens,69,0,0.0,0.0,0,0.0,1.7
+2026,Department of Environmental Protection,Environmental Protection,Staten Island,13,0,0.0,0.0,3,23.1,3.3
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),Bronx,31,1,3.2,4.6,11,35.5,37.5
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),Brooklyn,53,5,9.4,5.7,18,34.0,30.6
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),Manhattan,34,1,2.9,5.6,11,32.4,34.2
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),Queens,17,0,0.0,3.8,5,29.4,30.6
+2026,Dept. of Health & Mental Hygiene,Health (DOHMH),Staten Island,1,0,0.0,0.0,0,0.0,34.6
+2026,School Construction Authority,School Construction Authority,Bronx,0,0,,,0,,
+2026,School Construction Authority,School Construction Authority,Brooklyn,53,0,0.0,0.0,0,0.0,0.0
+2026,School Construction Authority,School Construction Authority,Manhattan,48,0,0.0,0.0,0,0.0,0.0
+2026,School Construction Authority,School Construction Authority,Queens,27,0,0.0,0.0,0,0.0,0.0
+2026,School Construction Authority,School Construction Authority,Staten Island,4,0,0.0,0.0,0,0.0,0.0
+2026,Department for the Aging,Aging,Bronx,19,4,21.1,12.2,9,47.4,37.7
+2026,Department for the Aging,Aging,Brooklyn,39,2,5.1,11.9,9,23.1,35.7
+2026,Department for the Aging,Aging,Manhattan,39,8,20.5,16.0,17,43.6,34.4
+2026,Department for the Aging,Aging,Queens,32,3,9.4,9.4,9,28.1,26.4
+2026,Department for the Aging,Aging,Staten Island,3,0,0.0,26.6,0,0.0,34.3
+2026,Department of Education,Education (DOE),Bronx,41,0,0.0,0.0,0,0.0,0.0
+2026,Department of Education,Education (DOE),Brooklyn,17,0,0.0,0.0,0,0.0,0.0
+2026,Department of Education,Education (DOE),Manhattan,55,0,0.0,0.0,0,0.0,0.0
+2026,Department of Education,Education (DOE),Queens,33,0,0.0,0.0,0,0.0,0.0
+2026,Department of Education,Education (DOE),Staten Island,4,0,0.0,0.0,0,0.0,0.0
+2026,Housing Preservation & Development,Housing (HPD),Bronx,22,18,81.8,52.9,13,59.1,54.1
+2026,Housing Preservation & Development,Housing (HPD),Brooklyn,41,19,46.3,52.6,32,78.0,59.2
+2026,Housing Preservation & Development,Housing (HPD),Manhattan,72,31,43.1,49.2,34,47.2,54.1
+2026,Housing Preservation & Development,Housing (HPD),Queens,24,12,50.0,49.4,9,37.5,56.0
+2026,Housing Preservation & Development,Housing (HPD),Staten Island,0,0,,,0,,
+2026,MTA / NYC Transit,MTA / NYC Transit,Bronx,20,0,0.0,0.0,0,0.0,0.0
+2026,MTA / NYC Transit,MTA / NYC Transit,Brooklyn,53,0,0.0,0.0,0,0.0,0.0
+2026,MTA / NYC Transit,MTA / NYC Transit,Manhattan,21,0,0.0,0.0,0,0.0,0.0
+2026,MTA / NYC Transit,MTA / NYC Transit,Queens,25,0,0.0,0.0,0,0.0,0.0
+2026,MTA / NYC Transit,MTA / NYC Transit,Staten Island,1,0,0.0,0.0,0,0.0,0.0
+2026,Youth & Community Development,Youth (DYCD),Bronx,25,0,0.0,0.0,3,12.0,16.3
+2026,Youth & Community Development,Youth (DYCD),Brooklyn,26,0,0.0,0.0,6,23.1,19.9
+2026,Youth & Community Development,Youth (DYCD),Manhattan,32,0,0.0,0.0,10,31.2,27.4
+2026,Youth & Community Development,Youth (DYCD),Queens,14,0,0.0,0.0,0,0.0,6.0
+2026,Youth & Community Development,Youth (DYCD),Staten Island,3,0,0.0,0.0,0,0.0,11.4
+2026,Economic Development Corporation,Economic Development Corp.,Bronx,11,4,36.4,21.6,3,27.3,53.5
+2026,Economic Development Corporation,Economic Development Corp.,Brooklyn,29,2,6.9,9.6,19,65.5,61.3
+2026,Economic Development Corporation,Economic Development Corp.,Manhattan,19,0,0.0,5.1,12,63.2,65.3
+2026,Economic Development Corporation,Economic Development Corp.,Queens,17,1,5.9,9.4,13,76.5,65.4
+2026,Economic Development Corporation,Economic Development Corp.,Staten Island,1,1,100.0,27.3,1,100.0,81.8
+2026,Fire Department,Fire,Bronx,9,0,0.0,0.0,0,0.0,0.0
+2026,Fire Department,Fire,Brooklyn,25,0,0.0,0.0,0,0.0,0.0
+2026,Fire Department,Fire,Manhattan,6,0,0.0,0.0,0,0.0,0.0
+2026,Fire Department,Fire,Queens,40,0,0.0,0.0,0,0.0,0.0
+2026,Fire Department,Fire,Staten Island,2,0,0.0,0.0,0,0.0,0.0

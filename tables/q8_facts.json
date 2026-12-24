@@ -1,0 +1,53 @@
+{
+ "both_years_prior_row_found": 2845,
+ "both_years_requests": 3018,
+ "both_years_same_explanation": 247,
+ "both_years_same_explanation_different_reply": 118,
+ "both_years_same_explanation_different_reply_by_agency": {
+  "Economic Development Corp.": 4,
+  "Health (DOHMH)": 71,
+  "Social Services (HRA)": 8,
+  "Transportation": 20,
+  "Youth (DYCD)": 6
+ },
+ "example_aging": {
+  "agency": "Aging",
+  "answers": 69,
+  "can": 3,
+  "cannot": 65,
+  "oppose": 1,
+  "text": "NYC Aging will need additional funding for this"
+ },
+ "example_parks_capital": {
+  "agency": "Parks",
+  "answers": 6,
+  "can": 5,
+  "cannot": 1,
+  "text": "There is capital funding for this project"
+ },
+ "example_parks_capital_by_board": {
+  "QCB11": "can 1",
+  "QCB14": "can 2",
+  "QCB9": "can 2, cannot 1"
+ },
+ "example_police_try": {
+  "agency": "Police",
+  "answers": 11,
+  "can": 5,
+  "cannot": 5,
+  "completed": 1,
+  "text": "The agency will try to accommodate this issue within existing resources"
+ },
+ "fy2027_answers_against_usual_reply": 92,
+ "fy2027_answers_against_usual_reply_in_synonym_groups": 27,
+ "fy2027_answers_against_usual_reply_pct": 2.8,
+ "fy2027_answers_explanation_under_other_reply": 439,
+ "fy2027_answers_explanation_under_other_reply_pct": 13.1,
+ "fy2027_answers_with_those_explanations": 181,
+ "fy2027_board_cases_with_both": 16,
+ "fy2027_can_and_cannot_answers_against_usual_reply": 35,
+ "fy2027_explained_answers": 3341,
+ "fy2027_explanations_can_and_cannot_or_oppose": 14,
+ "fy2027_explanations_synonyms_only": 19,
+ "fy2027_explanations_under_two_or_more_replies": 55
+}

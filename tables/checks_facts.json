@@ -1,0 +1,153 @@
+{
+ "fy2026_app": {
+  "alternative": 100,
+  "can": 605,
+  "cannot": 1366,
+  "completed": 187,
+  "none": 12,
+  "oppose": 1371,
+  "other": 3,
+  "unclear": 176
+ },
+ "fy2026_identical_totals": false,
+ "fy2026_register": {
+  "alternative": 109,
+  "can": 735,
+  "cannot": 1382,
+  "completed": 0,
+  "none": 19,
+  "oppose": 1561,
+  "other": 0,
+  "unclear": 0
+ },
+ "fy2026_register_layout_replies": {
+  "alternative": 11,
+  "can": 105,
+  "cannot": 244,
+  "oppose": 306
+ },
+ "fy2026_register_layout_rows": 666,
+ "fy2026_same_reply_pct": 88.4,
+ "fy2026_statement_completed_in_register": {
+  "alternative": 4,
+  "can": 122,
+  "cannot": 4,
+  "none": 11,
+  "oppose": 46
+ },
+ "fy2026_statement_rows_matched": 3139,
+ "fy2026_statement_rows_oppose": 1065,
+ "fy2026_statement_unclear_in_register": {
+  "alternative": 5,
+  "can": 8,
+  "cannot": 12,
+  "none": 7,
+  "oppose": 144
+ },
+ "fy2027_app": {
+  "alternative": 93,
+  "can": 706,
+  "cannot": 1586,
+  "completed": 458,
+  "none": 0,
+  "oppose": 807,
+  "other": 0,
+  "unclear": 159
+ },
+ "fy2027_identical_totals": true,
+ "fy2027_queens_transportation_will_try_matched": "29 of 29",
+ "fy2027_register": {
+  "alternative": 93,
+  "can": 706,
+  "cannot": 1586,
+  "completed": 458,
+  "none": 0,
+  "oppose": 807,
+  "other": 0,
+  "unclear": 159
+ },
+ "fy2027_rows_matched": 3809,
+ "fy2027_same_reply": 3809,
+ "register_Education (DOE + SCA)_fy2026": {
+  "oppose": 282,
+  "total": 282
+ },
+ "register_Education (DOE + SCA)_fy2027": {
+  "alternative": 1,
+  "can": 18,
+  "cannot": 109,
+  "completed": 23,
+  "oppose": 139,
+  "total": 292,
+  "unclear": 2
+ },
+ "register_Environmental Protection_fy2026": {
+  "can": 1,
+  "cannot": 6,
+  "oppose": 189,
+  "total": 196
+ },
+ "register_Environmental Protection_fy2027": {
+  "cannot": 7,
+  "oppose": 187,
+  "total": 194
+ },
+ "register_Fire_fy2026": {
+  "oppose": 82,
+  "total": 82
+ },
+ "register_Fire_fy2027": {
+  "can": 19,
+  "cannot": 52,
+  "completed": 2,
+  "oppose": 2,
+  "total": 77,
+  "unclear": 2
+ },
+ "register_Health (DOHMH)_fy2026": {
+  "alternative": 15,
+  "can": 7,
+  "cannot": 96,
+  "oppose": 16,
+  "total": 134
+ },
+ "register_Health (DOHMH)_fy2027": {
+  "completed": 144,
+  "oppose": 1,
+  "total": 146,
+  "unclear": 1
+ },
+ "register_MTA / NYC Transit_fy2026": {
+  "oppose": 120,
+  "total": 120
+ },
+ "register_MTA / NYC Transit_fy2027": {
+  "oppose": 111,
+  "total": 111
+ },
+ "register_Police_fy2026": {
+  "oppose": 221,
+  "total": 221
+ },
+ "register_Police_fy2027": {
+  "can": 20,
+  "cannot": 198,
+  "completed": 10,
+  "oppose": 2,
+  "total": 238,
+  "unclear": 8
+ },
+ "register_Youth (DYCD)_fy2026": {
+  "alternative": 1,
+  "cannot": 49,
+  "oppose": 49,
+  "total": 99
+ },
+ "register_Youth (DYCD)_fy2027": {
+  "alternative": 2,
+  "cannot": 23,
+  "completed": 80,
+  "oppose": 1,
+  "total": 106
+ }
+}

@@ -1,0 +1,29 @@
+agency,short,variant,stock_sentences,in_one_borough,in_one_borough_by_chance,share_of_shuffles_at_least_as_many
+Department of Parks & Recreation,Parks,masked,54,29,1.2,0.0
+Department of Parks & Recreation,Parks,exact,50,26,1.2,0.0
+Department of Transportation,Transportation,masked,20,19,0.8,0.0
+Department of Transportation,Transportation,exact,19,18,0.8,0.0
+Police Department,Police,masked,25,1,0.4,0.249
+Police Department,Police,exact,25,1,0.3,0.2446
+Department of Sanitation,Sanitation,masked,7,1,0.1,0.0507
+Department of Sanitation,Sanitation,exact,7,2,0.1,0.055
+Department of Environmental Protection,Environmental Protection,masked,0,0,0.0,1.0
+Department of Environmental Protection,Environmental Protection,exact,0,0,0.0,1.0
+Dept. of Health & Mental Hygiene,Health (DOHMH),masked,10,1,0.2,0.1361
+Dept. of Health & Mental Hygiene,Health (DOHMH),exact,10,1,0.2,0.1404
+School Construction Authority,School Construction Authority,masked,5,0,0.0,1.0
+School Construction Authority,School Construction Authority,exact,5,0,0.0,1.0
+Department for the Aging,Aging,masked,3,0,0.0,1.0
+Department for the Aging,Aging,exact,3,0,0.0,1.0
+Department of Education,Education (DOE),masked,1,0,0.1,1.0
+Department of Education,Education (DOE),exact,1,0,0.0,1.0
+Housing Preservation & Development,Housing (HPD),masked,16,0,0.1,1.0
+Housing Preservation & Development,Housing (HPD),exact,16,0,0.1,1.0
+MTA / NYC Transit,MTA / NYC Transit,masked,0,0,0.0,1.0
+MTA / NYC Transit,MTA / NYC Transit,exact,0,0,0.0,1.0
+Youth & Community Development,Youth (DYCD),masked,9,2,0.2,0.048
+Youth & Community Development,Youth (DYCD),exact,9,2,0.2,0.0509
+Economic Development Corporation,Economic Development Corp.,masked,7,0,0.2,1.0
+Economic Development Corporation,Economic Development Corp.,exact,6,0,0.2,1.0
+Fire Department,Fire,masked,9,1,0.2,0.1587
+Fire Department,Fire,exact,9,1,0.2,0.1634

@@ -1,0 +1,9 @@
+answer,fy2026,fy2027,change,largest_agency_changes
+can,605,706,101,Parks +53; Small Business Services -25; Transportation +23; Police +20; Fire +19; School Construction Authority +16
+cannot,1366,1586,220,Police +193; School Construction Authority +96; Health (DOHMH) -96; Fire +52; Parks -42; Youth (DYCD) -28
+completed,187,458,271,Health (DOHMH) +144; Youth (DYCD) +49; School Construction Authority +16; Children's Services (ACS) +16; Parks -12; Social Services (HRA) +10
+alternative,100,93,-7,Transportation +45; Health (DOHMH) -15; Parks -10; Sanitation -5; Buildings -4; Children's Services (ACS) -3
+unclear,176,159,-17,Transportation -15; Parks -10; Social Services (HRA) +9; Housing (HPD) -7; NYCHA -7; Police +6
+oppose,1371,807,-564,Police -210; School Construction Authority -122; Fire -80; Transportation -73; Education (DOE) -32; Health (DOHMH) -17
+other,3,0,-3,Housing (HPD) -1; School Construction Authority -1; Police -1
+none,12,0,-12,Parks -3; Social Services (HRA) -2; Sanitation -2; NYCHA -1; Management & Budget (OMB) -1; Citywide Admin. Services -1

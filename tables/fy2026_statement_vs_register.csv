@@ -1,0 +1,8 @@
+statement_reply,can,cannot,alternative,oppose,none
+can,500,0,0,0,0
+cannot,0,1121,0,0,0
+completed,122,4,4,46,11
+alternative,0,0,89,0,0
+unclear,8,12,5,144,7
+oppose,0,0,0,1065,0
+other,0,1,0,0,0

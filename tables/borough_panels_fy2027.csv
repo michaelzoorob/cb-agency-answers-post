@@ -1,0 +1,6 @@
+borough,dep_requests,dep_explained,parks_requests,parks_tailored,transportation_requests,transportation_can,transportation_can_boilerplate
+Manhattan,24,0,177,115,120,54,0
+Bronx,20,0,141,74,88,27,1
+Brooklyn,70,0,270,97,211,25,0
+Queens,65,0,238,77,182,98,66
+Staten Island,12,7,9,7,16,0,0

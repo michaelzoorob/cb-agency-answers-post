@@ -1,0 +1,30 @@
+fy,borough,type,requests,can,can_boilerplate,can_other,pct_can,pct_can_other
+2026,Bronx,All,96,3,0,3,3.12,3.12
+2026,Brooklyn,All,217,38,0,38,17.51,17.51
+2026,Manhattan,All,106,27,0,27,25.47,25.47
+2026,Queens,All,185,112,71,41,60.54,22.16
+2026,Staten Island,All,24,1,0,1,4.17,4.17
+2026,Bronx,Capital,73,2,0,2,2.74,2.74
+2026,Brooklyn,Capital,138,32,0,32,23.19,23.19
+2026,Manhattan,Capital,49,15,0,15,30.61,30.61
+2026,Queens,Capital,145,93,59,34,64.14,23.45
+2026,Staten Island,Capital,24,1,0,1,4.17,4.17
+2026,Bronx,Expense,23,1,0,1,4.35,4.35
+2026,Brooklyn,Expense,79,6,0,6,7.59,7.59
+2026,Manhattan,Expense,57,12,0,12,21.05,21.05
+2026,Queens,Expense,40,19,12,7,47.5,17.5
+2027,Bronx,All,88,27,1,26,30.68,29.55
+2027,Brooklyn,All,211,25,0,25,11.85,11.85
+2027,Manhattan,All,120,54,0,54,45.0,45.0
+2027,Queens,All,182,98,66,32,53.85,17.58
+2027,Staten Island,All,16,0,0,0,0.0,0.0
+2027,Bronx,Capital,69,23,0,23,33.33,33.33
+2027,Brooklyn,Capital,143,21,0,21,14.69,14.69
+2027,Manhattan,Capital,58,21,0,21,36.21,36.21
+2027,Queens,Capital,134,74,54,20,55.22,14.93
+2027,Staten Island,Capital,15,0,0,0,0.0,0.0
+2027,Bronx,Expense,19,4,1,3,21.05,15.79
+2027,Brooklyn,Expense,68,4,0,4,5.88,5.88
+2027,Manhattan,Expense,62,33,0,33,53.23,53.23
+2027,Queens,Expense,48,24,12,12,50.0,25.0
+2027,Staten Island,Expense,1,0,0,0,0.0,0.0

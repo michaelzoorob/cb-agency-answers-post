@@ -1,0 +1,51 @@
+{
+ "dot_can_hedged": "67 of 204",
+ "dot_fy2026_Bronx": "can 3 of 96 (3.1%); boilerplate 0; other can 3 (3.1%)",
+ "dot_fy2026_Brooklyn": "can 38 of 217 (17.5%); boilerplate 0; other can 38 (17.5%)",
+ "dot_fy2026_Brooklyn_Capital": "can 32 of 138 (23.2%)",
+ "dot_fy2026_Brooklyn_Expense": "can 6 of 79 (7.6%)",
+ "dot_fy2026_Manhattan": "can 27 of 106 (25.5%); boilerplate 0; other can 27 (25.5%)",
+ "dot_fy2026_Queens": "can 112 of 185 (60.5%); boilerplate 71; other can 41 (22.2%)",
+ "dot_fy2026_Queens_Capital": "can 93 of 145 (64.1%)",
+ "dot_fy2026_Queens_Expense": "can 19 of 40 (47.5%)",
+ "dot_fy2026_Staten Island": "can 1 of 24 (4.2%); boilerplate 0; other can 1 (4.2%)",
+ "dot_fy2027_Bronx": "can 27 of 88 (30.7%); boilerplate 1; other can 26 (29.5%)",
+ "dot_fy2027_Brooklyn": "can 25 of 211 (11.8%); boilerplate 0; other can 25 (11.8%)",
+ "dot_fy2027_Brooklyn_Capital": "can 21 of 143 (14.7%)",
+ "dot_fy2027_Brooklyn_Expense": "can 4 of 68 (5.9%)",
+ "dot_fy2027_Manhattan": "can 54 of 120 (45.0%); boilerplate 0; other can 54 (45.0%)",
+ "dot_fy2027_Queens": "can 98 of 182 (53.8%); boilerplate 66; other can 32 (17.6%)",
+ "dot_fy2027_Queens_Capital": "can 74 of 134 (55.2%)",
+ "dot_fy2027_Queens_Expense": "can 24 of 48 (50.0%)",
+ "dot_fy2027_Staten Island": "can 0 of 16 (0.0%); boilerplate 0; other can 0 (0.0%)",
+ "dot_queens_fy2026_boilerplate_split": {
+  "total": 71,
+  "webform or other only": 23,
+  "will continue (no try)": 9,
+  "will try or seek to": 39
+ },
+ "dot_queens_fy2027_boilerplate_split": {
+  "total": 66,
+  "webform or other only": 7,
+  "will continue (no try)": 8,
+  "will try or seek to": 51
+ },
+ "fy2027_can_hedged": 113,
+ "fy2027_can_hedged_pct": 16.0,
+ "fy2027_can_n": 706,
+ "hpd_can_says_continue": "69 of 88",
+ "seek_within_existing (all agencies)": {
+  "cannot": 44
+ },
+ "try_this_issue (Transportation, Queens)": {
+  "can": 18,
+  "cannot": 10,
+  "oppose": 1
+ },
+ "try_this_issue (all agencies)": {
+  "can": 23,
+  "cannot": 15,
+  "completed": 1,
+  "oppose": 1
+ }
+}
